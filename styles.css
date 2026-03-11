@@ -170,6 +170,11 @@ body {
   flex-shrink: 0;
 }
 
+.logo-mark img{
+    width: 100%;
+    border-radius: 8px;
+}
+
 .logo-text {
   font-size: 0.95rem;
   font-weight: 300;
@@ -635,7 +640,7 @@ body {
   line-height: 1.6;
 }
 
-.module-tag {
+/* .module-tag {
   display: inline-block;
   font-size: 0.7rem;
   font-weight: 700;
@@ -646,7 +651,7 @@ body {
   padding: 0.25rem 0.6rem;
   border-radius: 4px;
   margin-top: 1rem;
-}
+} */
 
 .highlight-card {
   background: linear-gradient(135deg, var(--dark) 0%, #2d2830 100%);
@@ -656,10 +661,10 @@ body {
 
 .highlight-card h3 { color: var(--gold); }
 .highlight-card p { color: rgba(231,227,203,0.8); }
-.highlight-card .module-tag {
+/* .highlight-card .module-tag {
   background: rgba(192,165,98,0.15);
   color: var(--gold);
-}
+} */
 
 @media (min-width: 600px) {
   .modules-grid { grid-template-columns: 1fr 1fr; }
@@ -949,12 +954,13 @@ body {
   background: var(--dark);
 }
 
-.checkout-cards {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
-  max-width: 800px;
-  margin: 0 auto;
+.checkout-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+    align-items: center;
 }
 
 .checkout-card {
@@ -1089,6 +1095,25 @@ body {
   align-items: center;
   gap: 0.6rem;
   margin-bottom: 0.5rem;
+}
+
+.social-link {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.social-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(59, 130, 246, 0.5);
+  transform: scale(1.1);
 }
 
 .footer-copy { font-size: 0.85rem; }
