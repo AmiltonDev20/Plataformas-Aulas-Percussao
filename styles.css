@@ -1097,6 +1097,12 @@ body {
   margin-bottom: 0.5rem;
 }
 
+.instagram-icon {
+            font-size: 30px;
+            color: #E1306C; /* Cor do Instagram */
+            text-decoration: none;
+}
+
 .social-link {
   width: 48px;
   height: 48px;
